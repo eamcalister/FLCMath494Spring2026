@@ -4,17 +4,15 @@
 <!--Organize your course schedule as you see fit.-->
 <!--A course schedule is a required element per FLC syllabus policy.-->    
 <paragraphs>
-    <title>Week 1</title>
+    <title>Week 1 (1/11 through 1/15)</title>
     <p>
+        Learning Lean 1
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -24,7 +22,8 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 2</title>
+    <title>Week 2 (1/18 through 1/22)</title>
+    (Learn Lean 2)
     <p>
     <tabular>
         <row>
@@ -32,9 +31,6 @@
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -44,17 +40,15 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 3</title>
+    <title>Week 3 (1/25 through 1/29)</title>
     <p>
+    (Learn Lean 3)
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -64,17 +58,15 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 4</title>
+    <title>Week 4 (2/1 through 2/5)</title>
     <p>
+        (Assisted Case Studies 1)
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -84,8 +76,9 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 5</title>
+    <title>Week 5 (2/8 through 2/12)</title>
     <p>
+        (Assisted Case Studies 2)
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
@@ -94,7 +87,22 @@
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Mini Break, no class</cell>
+        </row>
+    </tabular>
+    </p>
+</paragraphs>
+
+<paragraphs>
+    <title>Week 6 (2/15 through 2/19)</title>
+    <p>
+        (delegated Case Studies 1)
+    <tabular>
+        <row>
+            <cell>Monday</cell> <cell>Section?, Topic</cell>
+        </row>
+        <row>
+            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -104,17 +112,15 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 6</title>
+    <title>Week 7 (2/22 through 2/26)</title>
     <p>
+        (Delegated Case Studies 2)
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -124,8 +130,9 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 7</title>
+    <title>Week 8 (3/1 through 3/5)</title>
     <p>
+        (Instructional Design 1)
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
@@ -134,7 +141,23 @@
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Section?, Topic</cell>
+        </row>
+    </tabular>
+    </p>
+    Pikes Peak? 
+</paragraphs>
+
+<paragraphs>
+    <title>Week 9 (3/8 through 3/12)</title>
+    <p>
+        (Instructional Design 2)
+    <tabular>
+        <row>
+            <cell>Monday</cell> <cell>Section?, Topic</cell>
+        </row>
+        <row>
+            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -144,17 +167,51 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 8</title>
+    <title>Week 10 (3/22 through 3/26)</title>
     <p>
+        (Classroom intervention 1)
+    <tabular>
+        <row>
+            <cell>Monday</cell> <cell>Group 1 Does, Group 2 Observes</cell>
+        </row>
+        <row>
+            <cell>Wednesday</cell> <cell></cell>
+        </row>
+        <row>
+            <cell>Friday</cell> <cell>Post Mortem</cell>
+        </row>
+    </tabular>
+    </p>
+</paragraphs>
+
+<paragraphs>
+    <title>Week 11 (3/29 through 4/2)</title>
+    <p>
+        (Classroom Intervention 2)
+    <tabular>
+        <row>
+            <cell>Monday</cell> <cell>Group 2 Does, Group 1 Observes</cell>
+        </row>
+        <row>
+            <cell>Wednesday</cell> <cell></cell>
+        </row>
+        <row>
+            <cell>Friday</cell> <cell>Post Mortem</cell>
+        </row>
+    </tabular>
+    </p>
+</paragraphs>
+
+<paragraphs>
+    <title>Week 12 (4/5 through 4/9)</title>
+    <p>
+        Paper writing and talk/poster making
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
@@ -164,7 +221,7 @@
 </paragraphs>
 
 <paragraphs>
-    <title>Week 9</title>
+    <title>Week 13 (4/12 through 4/16)</title>
     <p>
     <tabular>
         <row>
@@ -172,109 +229,25 @@
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
         </row>
     </tabular>
+    MAA meeting?
     </p>
 </paragraphs>
 
 <paragraphs>
-    <title>Week 10</title>
+    <title>Week 14 (4/19 through 4/23)</title>
     <p>
+        Symposium
     <tabular>
         <row>
             <cell>Monday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
-        </row>
-    </tabular>
-    </p>
-</paragraphs>
-
-<paragraphs>
-    <title>Week 11</title>
-    <p>
-    <tabular>
-        <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
-        </row>
-    </tabular>
-    </p>
-</paragraphs>
-
-<paragraphs>
-    <title>Week 12</title>
-    <p>
-    <tabular>
-        <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
-        </row>
-    </tabular>
-    </p>
-</paragraphs>
-
-<paragraphs>
-    <title>Week 13</title>
-    <p>
-    <tabular>
-        <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
-        </row>
-    </tabular>
-    </p>
-</paragraphs>
-
-<paragraphs>
-    <title>Week 14</title>
-    <p>
-    <tabular>
-        <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
-        </row>
-        <row>
-            <cell>Thursday</cell> <cell>Section?, Topic</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Section?, Topic</cell>
