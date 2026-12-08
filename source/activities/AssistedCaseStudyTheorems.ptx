@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
     <!-- When creating a new activity, make a copy of this file with appropriate name -->
-        <worksheet margin="1in" bottom="1.25cm" xml:id="Assisted Theorems">
+        <worksheet margin="1in" bottom="1.25cm" xml:id="Assisted-Theorems">
             <title>Activity Title</title>
 
             <introduction>
@@ -10,11 +10,87 @@
                 </p>
             </introduction>
 
-            <exercise workspace="2in">
+            <exercise>
                 <statement>
                     <p>
-                        This is the first exercise.
+                         <term>Theorem</term> If <m>f:\mathbb{R}\to \mathbb{R}</m> is defined by <m>f(x) = mx + b</m>, with <m>m\neq 0</m>, then <m>f</m> is a bijection with inverse <m>f^{-1}(y) = \frac{y-b}{m}</m>.
                     </p>
                 </statement>
             </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> For any <m>a, b \in \mathbb{R}</m>, <m>\sqrt{a+b} = \sqrt{a} + \sqrt{b}</m> if and only if <m>a = 0</m> or <m>b = 0</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> If <m>f:\mathbb{R}\to \mathbb{R}</m> is defined by <m>f(x) = a(x-h)^2 + k</m>, with <m>a &gt; 0</m>, then the unique minimum value of <m>f</m> is <m>k</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> There exist infinitely many prime numbers that are congruent to <m>3</m> modulo <m>4</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> If <m>f,g:\mathbb{R}\to \mathbb{R}</m> are strictly increasing, then <m>f\circ g</m> is strictly increasing.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> For all integers <m>n</m>, <m>n^3 - n</m> is divisible by <m>6</m>.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> For any integer <m>n</m>, <m>n^2</m> is even if and only if <m>n</m> is even.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> If <m>f:\mathbb{R}\to \mathbb{R}</m> is differentiable and <m>f'(x) = 0</m> for all <m>x\in \mathbb{R}</m>, then <m>f</m> is constant.
+                    </p>
+                </statement>
+            </exercise>
+            <exercise>
+                <statement>
+                    <p>
+                        <term>Theorem</term> Every closed subset of a compact toplogical space is compact.
+                    </p>
+                </statement>
+            </exercise>
+        <p>
+            For each of the results you selected:
+        </p> 
+        <ol>
+            <li>
+                <p>
+                    Write a proof of the result. You may look up the result in a textbook or online, but you must write the proof in your own words, cite any sources you used, and give explicit statements of any results you use in your proof.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Formalize your proof in Lean. You may use use an LLM to help construct the Lean code, but the Lean formalization must be faithful to the proof you wrote in part (a). You must also provide a brief explanation of how your Lean code corresponds to the steps in your proof.
+                </p>
+            </li>
+            <li>
+                <p>
+                    Write a reflection on the process of formalizing your proof in Lean. What was easy, what was difficult, and what additional information did you learn about the theorem? Also, specifically write down the results from Lean's mathlib that you used in your formalization, and explain how they were used in your proof.
+                </p>
+            </li>
+        </ol>
         </worksheet>
